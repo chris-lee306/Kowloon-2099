@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b0d15">
+<title>Christopher Lee / KOWLOON 2099</title>
+<meta name="description" content="Christopher Lee - Oxford Engineering Science, physical AI, healthcare robotics, music, languages and travel. Rooted in Hong Kong.">
+<meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Christopher Lee / KOWLOON 2099"><meta property="og:description" content="Oxford Engineering Science, physical AI, healthcare robotics, music, languages and travel. Rooted in Hong Kong."><meta property="og:type" content="website">
+<!-- Once the site has a domain, add: <meta property="og:image" content="https://YOUR-DOMAIN/preview.png"> -->
+<link rel="icon" type="image/png" href="{{img:favicon.png}}">
+<style>{{fonts}}{{css}}</style>
+<noscript><style>.need-js{display:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#express">Skip to the quick text version</a>
+
+<div id="bg" aria-hidden="true"><div class="sky dusk"></div><div class="sky dawn"></div><div class="stars"></div><div id="sun"></div><div class="plane">{{svg:plane}}</div><div class="layer" id="far"></div><div class="layer" id="mid"></div><canvas id="rain"></canvas></div>
+
+<header id="hud">
+  <a class="brand" href="#home" aria-label="Christopher Lee, home"><span class="seal" lang="zh-Hant">李</span><b>CHRISTOPHER LEE</b></a>
+  <nav id="route" aria-label="Sections"><div class="line"></div><div id="taxi">{{svg:taxi}}</div>
+    <a href="#home"><i></i><span>HOME</span><em lang="zh-Hant">主頁</em></a><a href="#work"><i></i><span>WORK</span><em lang="zh-Hant">項目</em></a><a href="#journey"><i></i><span>EXPERIENCE</span><em lang="zh-Hant">經歷</em></a><a href="#life"><i></i><span>LIFE</span><em lang="zh-Hant">生活</em></a><a href="#contact"><i></i><span>CONTACT</span><em lang="zh-Hant">聯絡</em></a>
+  </nav>
+  <div class="tools"><span id="clock" aria-hidden="true">18:52</span><button id="sound" class="need-js" aria-pressed="false" aria-label="Music and sound">♫ OFF</button><button id="openTerm" class="need-js" aria-label="Open the terminal">&gt;_</button><button id="openExpress" class="need-js" aria-label="Quick view: read everything on one plain page">QUICK VIEW</button></div>
+</header>
+
+<main id="ride" tabindex="0" aria-label="Kowloon street. Scroll, drag or use the arrow keys to explore."><div class="world">
+<div class="street">
+
+<section class="scene" id="home" aria-labelledby="t-home">
+  <div class="bld scaffold">
+    <div class="bamboo" aria-hidden="true"></div>
+    <div class="face">
+      <p class="strap">HONG KONG ↔ OXFORD</p>
+      <h1 id="t-home"><span>BUILDING</span><span>BETTER</span><span>FUTURES.</span></h1>
+      <p class="motto" lang="zh-Hant">立足香港，創造未來。</p>
+      <p class="intro"><b>Hi! I'm Chris.</b> I'm an Engineering Science student at the University of Oxford. I love robotics, physical AI, healthcare engineering, entrepreneurship… and people!</p>
+      <p class="row"><a class="btn hot" href="#work">EXPLORE WORK →</a><button class="btn need-js" data-room="chris">MEET CHRIS</button></p>
+    </div>
+  </div>
+  <div class="tl" style="--w:15;--h:50"><span class="neon pink v" style="--t:6;--x:9" lang="zh-Hant">九龍未來</span></div>
+  <div class="bld cinema"><div class="screen">{{svg:city}}</div><div class="marquee"><span lang="zh-Hant">九龍</span><b>KOWLOON 2099</b></div></div>
+  <div class="tl b" style="--w:19;--h:58"><span class="neon cyan v" style="--t:9;--x:-3" lang="zh-Hant">香港電車</span><span class="neon trad h" style="--t:43;--x:4" lang="zh-Hant">茶餐廳</span></div>
+  <div class="bld wall">
+    <div class="idcard"><span class="ghost" lang="zh-Hant" aria-hidden="true">李</span><p class="idtop"><span class="seal" lang="zh-Hant">李</span><span>IDENTITY / 852–2099</span></p><h2>ROOTED IN 852.</h2><div class="about"><p>I'm <b>Chris</b>, an Engineering Science student at the University of Oxford. Rooted in Hong Kong. Always in transit. Current stop: Oxford. I'm curious about how technology works, but equally interested in the people it is built for.</p><p>My interests are hugely diverse: from robotics and physical AI to music, languages, travel, theology and philosophy. I'd love my work to reflect all of that - not just what I do as an engineering student.</p><p>As the developing world's population ages, I hope to bring engineering and physical AI to humanity - revolutionising technology and creativity - to change lives and to build better futures.</p></div><p class="idfoot"><span>HKG ↔ OXF ↔ FUTURE<br>PERSONAL SEAL / <span lang="zh-Hant">私印</span></span><img src="{{img:seal.png}}" alt="Chris's Chinese signature seal"></p></div>
+    <ul class="flyers" aria-label="Skills"><li>PYTHON</li><li>MATLAB</li><li>ARDUINO / C</li><li>CAD</li><li>PYTORCH<small>learning</small></li><li>SO-101</li></ul>
+  </div>
+  <div class="tube bat" aria-hidden="true"><span class="arm"></span><svg viewBox="0 0 220 300"><g fill="none" stroke-linejoin="round" stroke-linecap="round"><path id="batp" d="M110 48C96 22 66 14 44 24C14 36 6 74 22 100C36 122 64 122 78 108C84 122 96 128 110 128C124 128 136 122 142 108C156 122 184 122 198 100C214 74 206 36 176 24C154 14 124 22 110 48Z" fill="#160509"/><circle cx="110" cy="208" r="78" fill="#160509"/><g class="r"><use href="#batp"/><circle cx="110" cy="208" r="78"/></g><g class="g"><path d="M110 66C98 42 72 32 52 40C30 50 26 76 36 92C48 106 66 102 76 88C84 104 96 112 110 112C124 112 136 104 144 88C154 102 172 106 184 92C194 76 190 50 168 40C148 32 122 42 110 66Z"/><circle cx="110" cy="208" r="66"/></g></g><text x="110" y="240" text-anchor="middle" class="r t" lang="zh-Hant">李</text></svg></div>
+  <div class="tl" style="--w:17;--h:44"><span class="neon pink h" style="--t:5;--x:3" lang="zh-Hant">未來科技</span></div>
+</section>
+
+<section class="scene" id="work" aria-labelledby="t-work">
+  <div class="plate"><h2 id="t-work"><span>Selected Work</span><span lang="zh-Hant">工程項目</span></h2><p>From human-machine interfaces to autonomous systems. An ongoing collection of engineering experiments and experiences.</p></div>
+  <div class="bld flats">
+    <button class="flat big" data-room="mimic" style="--a:var(--pink)"><span class="art">{{svg:mimic}}</span><span class="lab"><small>FLAGSHIP · ROBOT LEARNING</small><b>MIMIC</b><span>SO-101 robotic arm, behaviour cloning and demonstration data.</span></span></button>
+    <button class="flat" data-room="oxbots" style="--a:var(--cyan)"><span class="art">{{svg:oxbots}}</span><span class="lab"><small>2ND PLACE · CAMBRIDGE REGIONALS</small><b>UNIBOTS</b></span></button>
+    <button class="flat" data-room="ewb" style="--a:#b9e787"><span class="art">{{svg:ewb}}</span><span class="lab"><small>3 PROJECTS · 3 LEADS</small><b>ENGINEERING FOR IMPACT</b></span></button>
+    <button class="flat" data-room="emg" style="--a:var(--cyan)"><span class="art">{{svg:emg}}</span><span class="lab"><small>EMG EXOSKELETON</small><b>HUMAN AUGMENTATION</b></span></button>
+    <button class="flat" data-room="jalibi" style="--a:var(--amber)"><span class="art">{{svg:jalibi}}</span><span class="lab"><small>AI CITATION CHECKER</small><b>JALIBI</b></span></button>
+  </div>
+  <div class="tube " aria-hidden="true"><span class="arm"></span><div class="fr"><b lang="zh-Hant" data-t="冰">冰</b><b lang="zh-Hant" data-t="室">室</b></div></div>
+  <div class="tl b" style="--w:16;--h:52"><span class="neon cyan v" style="--t:7;--x:9" lang="zh-Hant">機械人</span></div>
+  <div class="bld arcade">
+    <div class="arcsign"><span lang="zh-Hant">機舖</span><b>CONTROLLED DESCENT</b></div>
+    <canvas id="game" width="960" height="560" role="img" aria-label="Rocket lander game. Hold thrust to slow the descent, or switch on the autopilot."></canvas>
+    <div class="pad need-js"><button id="thrust" class="btn hot">HOLD TO THRUST</button><button id="auto" class="btn">AUTOPILOT</button><button id="reset" class="btn">RESET</button><button class="btn" data-room="lander">THE REAL PROJECT →</button></div>
+    <p class="cap" id="gameMsg" role="status">Land under 5 m/s. The dashed curve is the target velocity for your height.</p>
+  </div>
+  <div class="tl" style="--w:18;--h:40"><span class="neon trad h" style="--t:6;--x:3" lang="zh-Hant">五金鋪</span></div>
+</section>
+
+<section class="scene" id="journey" aria-labelledby="t-journey">
+  <div class="plate"><h2 id="t-journey"><span>The Journey</span><span lang="zh-Hant">工作經歷</span></h2><p>One direction: becoming a better engineer.</p></div>
+  <div class="bld board"><div class="bhead"><span>EXPERIENCE <span lang="zh-Hant">經歷</span></span><span class="bus">{{svg:minibus}}</span></div><div id="rows"></div></div>
+  <div class="bld display vs" id="display" tabindex="0" aria-live="polite"></div>
+  <div class="bld site"><div class="tape"></div><div class="hoard"><p class="k">INTERNSHIP REFLECTION · JUL – SEP 2026</p><h3>TWO MONTHS AT AECOM.</h3><p class="quote">My biggest takeaway? University teaches you how to think - but the workplace demands a whole new set of skills.</p><ul><li><small>AYLESBURY LINK ROAD</small>From theory to the real world</li><li><small>SITE SAFETY</small>My first site visit!</li><li><small>GREAT GRID UPGRADE</small>Engineering is a team sport</li><li><small>STRUCTURAL MODELLING</small>Application is a skill in itself</li></ul><button class="btn dark need-js" data-room="aecom">READ MY REFLECTION →</button></div></div>
+  <div class="tl" style="--w:15;--h:47"><span class="neon pink v" style="--t:6;--x:8" lang="zh-Hant">牛津</span></div>
+  <div class="tube alt" aria-hidden="true"><span class="arm"></span><div class="fr"><b lang="zh-Hant" data-t="大">大</b><b lang="zh-Hant" data-t="排">排</b><b lang="zh-Hant" data-t="檔">檔</b></div></div>
+  <div class="bld poster"><figure><img src="{{img:brasenose.webp}}" alt="Cyberpunk interpretation of Brasenose College, Oxford"><figcaption><h3>OXFORD <em>TERM RECAP.</em></h3><p>A bit about my Oxford life! It’s still in the works....</p><p class="prog">● IN PROGRESS / <span lang="zh-Hant">未完待續</span></p><small>BRASENOSE COLLEGE · MEng ENGINEERING SCIENCE · 2025–2029</small></figcaption></figure></div>
+</section>
+
+<section class="scene" id="life" aria-labelledby="t-life">
+  <div class="plate"><h2 id="t-life"><span>Beyond Engineering</span><span lang="zh-Hant">生活</span></h2><p>What I’m reading, learning and enjoying outside the lab.</p></div>
+  <div class="stall langs"><div class="awn"></div><div class="in"><h3>FOUR LANGUAGES</h3><p class="say" id="say" aria-live="polite">Hi, I'm Chris.</p><div class="lrow"><button data-l="0" class="on"><b>EN</b><small>English<br>native C2</small></button><button data-l="1"><b lang="zh-Hant">粵</b><small>Cantonese<br>native C2</small></button><button data-l="2"><b lang="zh-Hant">普</b><small>Mandarin<br>fluent C1</small></button><button data-l="3"><b>FR</b><small>French<br>B2</small></button></div></div></div>
+  <div class="tube " aria-hidden="true"><span class="arm"></span><div class="fr"><b lang="zh-Hant" data-t="琴">琴</b><b lang="zh-Hant" data-t="行">行</b></div></div>
+  <div class="stall keys"><div class="awn g"></div><div class="in"><h3>JAZZ PIANO, FROM SCRATCH</h3><p>After reaching ABRSM Grade 8 in classical piano, I’m starting again in a new musical language: jazz. I’m looking forward to exploring improvisation, harmony and playing beyond the written score.</p><div id="piano" class="need-js" role="group" aria-label="Playable piano"></div><p class="row need-js"><button class="btn" id="iivi">PLAY A ii–V–I</button><span class="cap">Also: ABRSM Grade 5 violin</span></p></div></div>
+  <div class="stall recs"><div class="awn"></div><div class="in"><h3>ON REPEAT <span lang="zh-Hant">唱片</span></h3><div class="rrow">
+    <a href="https://panampanic.bandcamp.com/track/love-of-humanity" target="_blank" rel="noopener noreferrer"><span class="disc"><img src="{{img:rec1.webp}}" alt=""></span><b>Love of Humanity</b><small>Panam Panic ↗</small></a>
+    <a href="https://music.apple.com/us/song/1705353866" target="_blank" rel="noopener noreferrer"><span class="disc"><img src="{{img:rec2.webp}}" alt=""></span><b lang="zh-Hant">早班火車</b><small>Beyond ↗</small></a>
+    <a href="https://open.spotify.com/album/6b08FpNaFFTjc1dJ9DSWfn" target="_blank" rel="noopener noreferrer"><span class="disc"><img src="{{img:rec3.webp}}" alt=""></span><b>ordinary joe</b><small>Nujabes feat. Terry Callier ↗</small></a></div><p class="cap">Album artwork belongs to the respective rights holders.</p></div></div>
+  <div class="tube alt" aria-hidden="true"><span class="arm"></span><div class="fr"><b lang="zh-Hant" data-t="書">書</b><b lang="zh-Hant" data-t="局">局</b></div></div>
+  <div class="stall book"><div class="awn g"></div><div class="in"><div class="bart">{{svg:book}}</div><h3>CURRENTLY READING</h3><p><b>Walking with God through Pain and Suffering</b><br>Timothy Keller</p><p>Currently reading this exploration of faith, suffering and the Christian response to pain. Theology and philosophy are part of my interests beyond engineering.</p></div></div>
+  <div class="banners"><div style="--a:var(--pink)"><b lang="zh-Hant">武</b><span>Taekwondo<br>black belt</span></div><div style="--a:var(--amber)"><b lang="zh-Hant">書</b><span>Chinese<br>calligraphy</span></div><div style="--a:var(--cyan)"><b lang="zh-Hant">思</b><span>Theology &amp;<br>philosophy</span></div></div>
+  <div class="tube " aria-hidden="true"><span class="arm"></span><div class="fr"><b lang="zh-Hant" data-t="武">武</b><b lang="zh-Hant" data-t="館">館</b></div></div>
+  <div class="bld agency"><div class="agsign"><b lang="zh-Hant">旅行社</b><span>ELSEWHERE, WITH FRIENDS / 2026</span></div><ul id="cards"><li><b lang="ko">서울</b>Seoul, South Korea</li><li><b lang="en">Singapore</b></li><li><b lang="zh-Hans">深圳</b>Shenzhen, China</li><li><b lang="zh-Hans">珠海</b>Zhuhai, China</li><li><b lang="zh-Hans">东莞</b>Dongguan, China</li><li><b lang="de">Wien</b>Vienna, Austria</li><li><b lang="sk">Bratislava</b>Bratislava, Slovakia</li><li><b lang="it">Torino</b>Turin, Italy</li><li><b lang="it">Milano</b>Milan, Italy</li><li><b lang="de">Berlin</b>Berlin, Germany</li><li><b lang="de">Potsdam</b>Potsdam, Germany</li><li class="need-js"><button data-room="atlas">OPEN THE ATLAS →</button></li></ul></div>
+</section>
+<div class="road" aria-hidden="true"></div>
+<button id="tram" class="need-js" aria-label="Ring the tram bell">{{svg:tram}}<span id="ding" lang="zh-Hant" aria-hidden="true">叮叮！</span></button>
+</div>
+
+<section class="scene" id="contact" aria-labelledby="t-contact">
+  <div class="plate"><h2 id="t-contact"><span>Where Next?</span><span lang="zh-Hant">未來</span></h2><p>Two horizons: learn to build intelligent machines, then build a company that helps people.</p></div>
+  <div class="gate" style="--a:var(--cyan)"><p class="gno"><b>1</b><span>SHORT TERM</span></p><h3>PHYSICAL AI</h3><p>I want to work on intelligent systems that can perceive, learn and act in the physical world. I'm particularly excited by robot learning, manipulation and the connection between AI models and real hardware.</p><div class="note"><small>RESEARCH DIRECTION / ASPIRATION</small><b>Google DeepMind · Gemini Robotics</b><p>An example of the kind of research I'd love to contribute to.</p></div><ul class="chips"><li>ROBOT LEARNING</li><li>EMBODIED AI</li><li>MANIPULATION</li></ul></div>
+  <div class="gate" style="--a:var(--pink)"><p class="gno"><b>2</b><span>LONG TERM</span></p><h3>HEALTHCARE ROBOTICS</h3><p>My long-term goal is to found a company in healthcare robotics. I want to bring together engineering, entrepreneurship and a genuine understanding of people's needs to build technology that makes a difference in their lives.</p><div class="note"><small>LONG-TERM MISSION</small><b>Build a company that puts people first.</b><p>Develop international experience, then bring what I've learned back to Hong Kong.</p></div><ul class="chips"><li>HEALTHCARE</li><li>ROBOTICS</li><li>ENTREPRENEURSHIP</li></ul></div>
+  <div class="view" aria-hidden="true"></div>
+  <div class="exits"><h3>LET'S CONNECT.</h3><p>Interested in physical AI, healthcare robotics, entrepreneurship, music, languages or just a good conversation? I’d love to connect.</p>
+    <a href="mailto:christopher.lee@bnc.ox.ac.uk"><i>A1</i><span><b>Email</b><small>christopher.lee@bnc.ox.ac.uk</small></span></a><a href="https://www.linkedin.com/in/christopher-l-5453bb238" target="_blank" rel="noopener noreferrer"><i>A2</i><span><b>LinkedIn</b><small>Connect, or DM me for my CV</small></span></a><a href="#home" class="need-js"><i class="r" lang="zh-Hant">返</i><span><b>Back to the start</b><small>Home</small></span></a></div>
+  <div class="deck" aria-hidden="true"></div><div class="water" aria-hidden="true"></div><div class="ferry" aria-hidden="true">{{svg:ferry}}</div>
+</section>
+</div></main>
+
+<p id="hint" class="need-js" aria-hidden="true"><span class="fine">SCROLL, DRAG OR ← → TO EXPLORE</span><span class="coarse">SWIPE TO EXPLORE →</span></p>
+
+<dialog id="room" aria-labelledby="roomT"><div class="rbar"><span id="roomK"></span><span><button data-step="-1" aria-label="Previous project">←</button><button data-step="1" aria-label="Next project">→</button><button data-close>CLOSE ×</button></span></div><div class="rbody" id="roomB"></div></dialog>
+<dialog id="term" aria-label="Terminal"><div class="rbar"><span>KOWLOON OS / <span lang="zh-Hant">隱藏終端</span></span><span><button data-close>EXIT ×</button></span></div><pre id="out" aria-live="polite">KOWLOON OS
+Connection established. 歡迎入站。
+Type 'help' for available commands.
+</pre><form id="tf"><label for="cmd">852:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="help"></form></dialog>
+<div hidden id="atlasSrc">{{svg:asia}}{{svg:prd}}{{svg:europe}}</div>
+<div hidden id="portrait"><img src="{{img:portrait.webp}}" alt="Portrait of Chris" width="1180" height="1572"></div>
+<script>{{js}}</script>
+</body></html>
